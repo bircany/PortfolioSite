@@ -1,8 +1,15 @@
 import React from 'react';
-import { FaArrowRight, FaBrain, FaCloud, FaCode, FaDatabase } from 'react-icons/fa';
+import { FaArrowRight, FaBrain, FaCloud, FaCode, FaDatabase, FaMobileAlt } from 'react-icons/fa';
 import { useSitePreferences } from '../context/SitePreferences';
 
 const skillGroups = [
+  {
+    icon: <FaMobileAlt />,
+    number: '05',
+    title: 'Mobile & Cloud Backend',
+    statement: ['Flutter and Android apps backed by managed cloud services.', 'Yönetilen bulut servisleriyle desteklenen Flutter ve Android uygulamaları.'],
+    skills: ['Flutter', 'Dart', 'Android', 'Firebase', 'Supabase', 'Next.js'],
+  },
   {
     icon: <FaCode />,
     number: '01',

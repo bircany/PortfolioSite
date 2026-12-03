@@ -8,6 +8,7 @@ import Skills from './components/Skills';
 import SystemsLab from './components/SystemsLab';
 import Journal from './components/Journal';
 import Projects from './components/Projects';
+import WebsitesDelivered from './components/WebsitesDelivered';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -32,6 +33,7 @@ function App() {
         <Journal />
         <AdSlot slot={process.env.REACT_APP_ADSENSE_SLOT_JOURNAL} />
         <Projects />
+        <WebsitesDelivered />
         <Education />
         <Contact />
       </main>

@@ -55,7 +55,7 @@ const Hero = () => {
           <code>
             <span className="code-muted">{'{'}</span><br />
             &nbsp;&nbsp;role: <b>"backend_developer"</b>,<br />
-            &nbsp;&nbsp;stack: <b>["Java", ".NET", "AI"]</b>,<br />
+            &nbsp;&nbsp;stack: <b>["Java", ".NET", "Flutter", "AI"]</b>,<br />
             &nbsp;&nbsp;status: <i>"building"</i><br />
             <span className="code-muted">{'}'}</span>
           </code>
@@ -63,7 +63,7 @@ const Hero = () => {
       </div>
     </div>
     <div className="hero-marquee" aria-hidden="true">
-      <div>JAVA · SPRING BOOT · .NET CORE · MICROSERVICES · POSTGRESQL · DOCKER · AI SYSTEMS · CI/CD ·</div>
+      <div>JAVA · SPRING BOOT · .NET CORE · FLUTTER · ANDROID · MICROSERVICES · POSTGRESQL · DOCKER · AI SYSTEMS · CI/CD ·</div>
     </div>
   </section>
   );

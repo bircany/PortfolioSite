@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaArrowRight, FaBullseye, FaCode, FaRobot, FaSearch } from 'react-icons/fa';
+import { FaArrowRight, FaBullseye, FaCode, FaMobileAlt, FaRobot, FaSearch } from 'react-icons/fa';
 import { Link } from 'react-scroll';
 import { useSitePreferences } from '../context/SitePreferences';
 
@@ -7,6 +7,7 @@ const Services = () => {
   const { t } = useSitePreferences();
   const items = [
     { icon: <FaCode />, title: t.services.backend, body: t.services.backendBody, tag: 'JAVA · .NET · API' },
+    { icon: <FaMobileAlt />, title: t.services.mobile, body: t.services.mobileBody, tag: 'FLUTTER · ANDROID · FIREBASE' },
     { icon: <FaRobot />, title: t.services.ai, body: t.services.aiBody, tag: 'LLM · RAG · N8N' },
     { icon: <FaSearch />, title: t.services.seo, body: t.services.seoBody, tag: 'SEO · SCHEMA · GEO' },
     { icon: <FaBullseye />, title: t.services.ads, body: t.services.adsBody, tag: 'ADS · ANALYTICS · CRO' },

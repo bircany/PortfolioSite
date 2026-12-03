@@ -11,7 +11,7 @@ const copy = {
       titleBefore: 'I build the systems',
       titleEmphasis: 'behind',
       titleAfter: 'great products.',
-      lead: "I'm Bircan Yılmaz — a software engineer focused on scalable backend architecture, microservices and AI-integrated products.",
+      lead: "I'm Bircan Yılmaz — a software engineer focused on scalable backend architecture, microservices, Flutter/Android mobile apps and AI-integrated products.",
       work: 'Explore my work',
       contact: 'Contact me',
       location: 'İstanbul, Türkiye',
@@ -21,11 +21,11 @@ const copy = {
       titleBefore: 'Engineering with the',
       titleEmphasis: 'whole system',
       titleAfter: 'in mind.',
-      lead: 'I develop production-oriented backend systems across Java/Spring Boot and .NET, with a strong interest in scalable architecture and AI-powered products.',
+      lead: 'I develop production-oriented backend systems across Java/Spring Boot and .NET, and mobile apps with Flutter on Android, with a strong interest in scalable architecture and AI-powered products.',
       body: 'My experience spans e-commerce, news and subscription platforms, healthcare software and internal enterprise tools. I care about code quality, delivery pipelines and the runtime signals that keep software dependable after release.',
       cta: 'Start a conversation',
     },
-    services: { kicker: 'Available for projects', titleBefore: 'From backend architecture to', titleEmphasis: 'digital growth.', body: 'Selected services delivered independently and with my software consultancy network.', backend: 'Backend & API Development', backendBody: 'Scalable Java, Spring Boot and .NET services, integrations and modernization.', ai: 'AI & Workflow Automation', aiBody: 'LLM integrations, RAG, agents and n8n-based business automations.', seo: 'Web, SEO & GEO', seoBody: 'Fast websites with technical SEO, structured data and AI-search discoverability.', ads: 'Google Ads & Conversion', adsBody: 'Campaign-ready landing pages, measurement foundations and conversion-focused iteration.', cta: 'Discuss a project' },
+    services: { kicker: 'Available for projects', titleBefore: 'From backend architecture to', titleEmphasis: 'digital growth.', body: 'Selected services delivered independently and with my software consultancy network.', mobile: 'Flutter & Android Mobile Apps', mobileBody: 'Flutter/Dart Android apps with Firebase or Supabase backends, payments and push notifications.', backend: 'Backend & API Development', backendBody: 'Scalable Java, Spring Boot and .NET services, integrations and modernization.', ai: 'AI & Workflow Automation', aiBody: 'LLM integrations, RAG, agents and n8n-based business automations.', seo: 'Web, SEO & GEO', seoBody: 'Fast websites with technical SEO, structured data and AI-search discoverability.', ads: 'Google Ads & Conversion', adsBody: 'Campaign-ready landing pages, measurement foundations and conversion-focused iteration.', cta: 'Discuss a project' },
     experience: { kicker: 'Experience', title: 'From product requirements to production systems.', body: 'Hands-on experience across commerce, media, healthcare and enterprise software.' },
     skills: { kicker: 'Capabilities', titleBefore: 'A backend toolkit built for', titleEmphasis: 'real-world constraints.', body: 'Architecture, data, delivery and AI — considered as one connected system.', exploring: 'Currently exploring', github: "See what I'm building" },
     lab: { kicker: 'Interactive systems lab', title: 'How I think about a production backend.', body: 'Move your cursor across the system. Each layer is designed to make the next one more reliable.', hint: 'Hover a node to inspect its responsibility.' },
@@ -45,7 +45,7 @@ const copy = {
       titleBefore: 'İyi ürünlerin',
       titleEmphasis: 'arkasındaki',
       titleAfter: 'sistemleri kuruyorum.',
-      lead: 'Ben Bircan Yılmaz — ölçeklenebilir backend mimarileri, mikroservisler ve yapay zekâ entegre ürünler üzerine çalışan bir yazılım mühendisiyim.',
+      lead: 'Ben Bircan Yılmaz — ölçeklenebilir backend mimarileri, mikroservisler, Flutter/Android mobil uygulamalar ve yapay zekâ entegre ürünler üzerine çalışan bir yazılım mühendisiyim.',
       work: 'Projelerimi incele',
       contact: 'İletişime geç',
       location: 'İstanbul, Türkiye',
@@ -55,11 +55,11 @@ const copy = {
       titleBefore: 'Mühendisliğe',
       titleEmphasis: 'sistemin bütünüyle',
       titleAfter: 'bakıyorum.',
-      lead: 'Java/Spring Boot ve .NET ile üretim odaklı backend sistemleri geliştiriyor; ölçeklenebilir mimari ve yapay zekâ destekli ürünlere odaklanıyorum.',
+      lead: 'Java/Spring Boot ve .NET ile üretim odaklı backend sistemleri, Flutter ile Android mobil uygulamalar geliştiriyor; ölçeklenebilir mimari ve yapay zekâ destekli ürünlere odaklanıyorum.',
       body: 'E-ticaret, haber ve abonelik platformları, sağlık yazılımları ve kurumsal iç sistemlerde deneyim sahibiyim. Kod kalitesi, teslimat süreçleri ve yazılımı yayından sonra güvenilir tutan çalışma zamanı sinyallerini önemsiyorum.',
       cta: 'Birlikte konuşalım',
     },
-    services: { kicker: 'Projelere açığım', titleBefore: 'Backend mimarisinden', titleEmphasis: 'dijital büyümeye.', body: 'Bağımsız olarak ve yazılım danışmanlığı ağımla sunduğum seçili hizmetler.', backend: 'Backend & API Geliştirme', backendBody: 'Ölçeklenebilir Java, Spring Boot ve .NET servisleri, entegrasyonlar ve modernizasyon.', ai: 'Yapay Zekâ & Otomasyon', aiBody: 'LLM entegrasyonları, RAG, ajanlar ve n8n tabanlı iş otomasyonları.', seo: 'Web, SEO & GEO', seoBody: 'Teknik SEO, yapılandırılmış veri ve yapay zekâ arama görünürlüğü güçlü hızlı siteler.', ads: 'Google Ads & Dönüşüm', adsBody: 'Kampanyaya hazır açılış sayfaları, ölçüm altyapısı ve dönüşüm odaklı iyileştirme.', cta: 'Projeyi konuşalım' },
+    services: { kicker: 'Projelere açığım', titleBefore: 'Backend mimarisinden', titleEmphasis: 'dijital büyümeye.', body: 'Bağımsız olarak ve yazılım danışmanlığı ağımla sunduğum seçili hizmetler.', mobile: 'Flutter & Android Mobil Uygulama', mobileBody: 'Firebase veya Supabase backend, ödeme ve push bildirimleri içeren Flutter/Dart Android uygulamaları.', backend: 'Backend & API Geliştirme', backendBody: 'Ölçeklenebilir Java, Spring Boot ve .NET servisleri, entegrasyonlar ve modernizasyon.', ai: 'Yapay Zekâ & Otomasyon', aiBody: 'LLM entegrasyonları, RAG, ajanlar ve n8n tabanlı iş otomasyonları.', seo: 'Web, SEO & GEO', seoBody: 'Teknik SEO, yapılandırılmış veri ve yapay zekâ arama görünürlüğü güçlü hızlı siteler.', ads: 'Google Ads & Dönüşüm', adsBody: 'Kampanyaya hazır açılış sayfaları, ölçüm altyapısı ve dönüşüm odaklı iyileştirme.', cta: 'Projeyi konuşalım' },
     experience: { kicker: 'Deneyim', title: 'Ürün ihtiyacından canlı sistemlere.', body: 'E-ticaret, medya, sağlık ve kurumsal yazılım alanlarında uygulamalı deneyim.' },
     skills: { kicker: 'Yetkinlikler', titleBefore: 'Gerçek dünyanın', titleEmphasis: 'kısıtları için', body: 'Mimari, veri, teslimat ve yapay zekâ — tek bir bağlı sistem olarak.', exploring: 'Şu anda araştırıyorum', github: 'Ürettiklerimi incele' },
     lab: { kicker: 'İnteraktif sistem laboratuvarı', title: 'Canlı bir backend sistemini nasıl düşünüyorum?', body: 'İmleci sistem üzerinde gezdir. Her katman bir sonrakini daha güvenilir hale getirecek şekilde tasarlandı.', hint: 'Sorumluluğunu görmek için bir düğümün üzerine gel.' },
@@ -91,8 +91,8 @@ export const SitePreferencesProvider = ({ children }) => {
     localStorage.setItem('portfolio-language', language);
     document.title = language === 'tr' ? 'Bircan Yılmaz — Backend & Yapay Zekâ Geliştirici' : 'Bircan Yılmaz — Backend & AI Developer';
     const description = language === 'tr'
-      ? 'Bircan Yılmaz; Java, Spring Boot, .NET, mikroservisler ve yapay zekâ entegre ürünler geliştiren backend geliştirici.'
-      : 'Bircan Yılmaz is a backend and AI developer building Java, Spring Boot, .NET, microservices and AI-integrated products.';
+      ? 'Bircan Yılmaz; Java, Spring Boot, .NET, mikroservisler, Flutter/Android mobil uygulamalar ve yapay zekâ entegre ürünler geliştiren backend geliştirici.'
+      : 'Bircan Yılmaz is a backend and AI developer building Java, Spring Boot, .NET, microservices, Flutter/Android mobile apps and AI-integrated products.';
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
   }, [language]);
 
